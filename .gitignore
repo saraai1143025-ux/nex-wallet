@@ -1,0 +1,10 @@
+node_modules/
+state/
+.env
+.env.*
+config/*.env
+*.log
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.key

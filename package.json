@@ -1,0 +1,20 @@
+{
+  "name": "futre",
+  "version": "0.1.0",
+  "description": "Standalone wallet-style app with signup, login, buttons, and SQLite database",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "check": "node --check src/server.js && node --check public/app.js"
+  },
+  "dependencies": {
+    "@noble/hashes": "^2.2.0",
+    "@noble/secp256k1": "^3.1.0",
+    "@scure/btc-signer": "^2.2.0",
+    "better-sqlite3": "^11.8.1",
+    "qrcode": "^1.5.4"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
